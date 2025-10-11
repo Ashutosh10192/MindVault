@@ -1,10 +1,4 @@
-Perfect — since I’ve reviewed your full project (`MindVault`), screenshots, and the detailed roadmap PDF you shared, here’s a **professional, presentation-ready `README.md`** crafted exactly for your project.
-It’s designed to look **industry-standard (like GitHub trending AI repos)** — clean, rich in structure, and fully aligned with your FastAPI + React app, OCR integration, and AI question-generation system.
-
----
-
-```markdown
-# 🧠 MindVault – AI-Powered Learning & IQ Assessment System
+#  MindVault – AI-Powered Learning & IQ Assessment System
 
 > **Final Year Generative-AI Project**
 >
@@ -193,10 +187,9 @@ __pycache__/
 
 ## 🧑‍💻 Team & Credits
 
-* **Project Lead:** Rohan
+* **Project Lead:** Kushagra Chandel
 * **Backend & AI:** FastAPI · PyTorch · Transformers
 * **Frontend:** React · Tailwind · REST Integration
-* **Mentor/Guide:** (Your Professor’s Name)
 
 ---
 
@@ -214,26 +207,11 @@ This project is licensed under the **MIT License** – feel free to fork, modify
 * 📱 Mobile app version (React Native / Flutter)
 * 🧠 Neurosymbolic AI integration for deeper reasoning
 
----
-
-## 🖼 Screenshots
-
-**FastAPI Docs Interface**
-![FastAPI Docs](./screenshots/api_docs.png)
-
-**Question Generation Demo**
-![Question Generation](./screenshots/question_demo.png)
-
-**Dashboard Preview**
-![Dashboard](./screenshots/dashboard.png)
-
----
-
 ## 💬 Feedback & Contact
 
 If you find this project interesting or want to collaborate, reach out:
-📧 **[rohan.ai.dev@outlook.com](mailto:rohan.ai.dev@outlook.com)**
-🔗 [GitHub Profile](https://github.com/<your-username>)  |  [LinkedIn](https://linkedin.com/in/<your-link>)
+📧 **[Email](mailto:chandelkushagra@gmail.com)**
+🔗 [GitHub Profile](https://github.com/Kushagra-Chandel)  |  [LinkedIn](https://www.linkedin.com/in/kushagra-singh-chandel/)
 
 ---
 
@@ -241,9 +219,3 @@ If you find this project interesting or want to collaborate, reach out:
 
 ```
 
----
-
-Would you like me to:
-1. Make this README in **Markdown + embedded images format (ready to upload to GitHub)**, or  
-2. Convert it into a **beautiful, exportable PDF (with visuals & sections)** for your project report submission?
-```
