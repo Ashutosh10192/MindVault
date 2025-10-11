@@ -1,92 +1,62 @@
-#  MindVault – AI-Powered Learning & IQ Assessment System
+<h1 align="center">🧠 MindVault</h1>
 
-> **Final Year Generative-AI Project**
->
-> **MindVault** transforms how we read and learn.  
-> Upload any **book, PDF, or image**, and this intelligent system extracts text, generates questions, evaluates your responses, and predicts your **IQ and memorization strength** — all through advanced AI.
+<p align="center">
+  <b>An AI-powered Intelligent Learning & IQ Assessment System</b><br>
+  Built with ❤️ using <b>FastAPI</b> & <b>React.js</b>
+</p>
 
----
-
-## 🌟 Overview
-
-MindVault is an innovative **Generative AI application** that integrates **OCR**, **NLP**, and **Deep Learning** to create a personalized self-assessment tool.  
-It allows users to:
-- Upload PDFs or images containing study material.
-- Automatically extract text using **Tesseract OCR**.
-- Generate meaningful and context-aware questions using **Transformer models (T5 & Sentence-BERT)**.
-- Evaluate user responses to predict **IQ level** and **memory retention**.
-
-This project bridges the gap between **reading comprehension**, **AI analytics**, and **educational gamification**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12+-blue?logo=python" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-green?logo=fastapi" />
+  <img src="https://img.shields.io/badge/React-Frontend-blue?logo=react" />
+  <img src="https://img.shields.io/badge/OCR-Tesseract-orange?logo=google" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow" />
+</p>
 
 ---
 
-## 🚀 Key Features
+## 📘 Overview
 
-| Feature | Description |
-|----------|-------------|
-| 📄 **OCR Extraction** | Reads & extracts text from uploaded PDFs or images via **Tesseract OCR**. |
-| 🤖 **AI Question Generation** | Generates random, context-aware questions using **Transformers (T5)**. |
-| 🧩 **IQ & Memory Analysis** | Evaluates answers to estimate IQ and memorization power. |
-| ⚙️ **FastAPI Backend** | Handles file upload, text extraction, question generation & scoring logic. |
-| 💻 **React Frontend** | Simple and intuitive UI for uploads, responses, and analytics. |
-| 🔄 **Adaptive Learning** | Adjusts question difficulty based on previous user performance. |
-| ☁️ **Scalable Architecture** | Ready for deployment on AWS / GCP / Azure with GPU acceleration. |
+**MindVault** is an AI-driven education platform designed to test and enhance human memorization and intelligence through *Generative AI*.  
+Users can upload **PDFs or images**, and the system will:
 
----
+- Extract text via **OCR (Tesseract)**  
+- Generate **smart, contextual questions** using **Transformer models (T5, Sentence-BERT)**  
+- Evaluate answers to estimate **IQ level** and **memory retention power**
 
-## 🧠 Tech Stack
-
-### 🏗 Backend
-- **FastAPI** – Core API framework  
-- **PyTorch / Transformers** – For NLP and deep learning models  
-- **PyMuPDF (fitz)** – PDF reading & text extraction  
-- **pytesseract** – OCR for image-based documents  
-- **Sentence-Transformers** – For context & semantic understanding  
-
-### 🎨 Frontend
-- **React.js + JavaScript (Node v18 +)**
-- **Tailwind CSS / Material UI** for modern responsive UI
-
-### 🗄 Database / Storage
-- PostgreSQL / Firebase (for analytics & progress tracking)
-- AWS S3 / Firebase Storage (for document storage)
+🧩 In short — *MindVault helps you read, recall, and reason — like training your mind with AI.*
 
 ---
 
-## 📂 Folder Structure
+## ✨ Features
 
-```
+| 🧠 Feature | 💡 Description |
+|------------|----------------|
+| 📄 **Smart File Uploads** | Upload PDFs or images — MindVault automatically extracts text content. |
+| 🧩 **AI Question Generation** | Uses transformer models to generate meaningful questions from content. |
+| ⚙️ **FastAPI Backend** | Handles OCR, AI inference, and scoring logic securely and efficiently. |
+| 💻 **React Frontend** | Clean, responsive dashboard for uploads, answers, and analytics. |
+| 🔍 **IQ & Memory Analysis** | Predicts your intelligence and recall performance dynamically. |
+| 🔄 **Adaptive Learning** | Adjusts question difficulty based on user performance. |
+| ☁️ **Cloud Ready** | Scalable deployment on AWS / GCP / Azure with GPU acceleration. |
 
-MindVault Project App/
-│
-├── backend/
-│   ├── main.py
-│   ├── model/
-│   │   ├── config.json
-│   │   ├── tokenizer_config.json
-│   │   ├── special_tokens_map.json
-│   │   ├── model.safetensors
-│   │   └── vocab.txt
-│   └── ...
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.js
-│   │   ├── upload.js
-│   │   └── ...
-│   ├── package.json
-│   └── ...
-│
-├── venv/                  # Ignored in Git
-├── .gitignore
-├── README.md
-└── requirements.txt
+---
 
-````
+## 🧰 Tech Stack
+
+| Layer | Technology |
+|-------|-------------|
+| **Frontend** | React.js, Tailwind CSS |
+| **Backend** | FastAPI, PyTorch, Transformers, PyMuPDF (fitz), pytesseract |
+| **AI Models** | T5-base, Sentence-BERT |
+| **Database** | PostgreSQL / Firebase |
+| **Cloud & Tools** | AWS S3, Docker, Git, VS Code |
 
 ---
 
 ## ⚙️ Installation & Setup
+
+> Follow these simple steps to run MindVault locally 👇
 
 ### 🔹 1. Clone the repository
 ```bash
@@ -94,7 +64,7 @@ git clone https://github.com/<your-username>/MindVault.git
 cd "MindVault Project App"
 ````
 
-### 🔹 2. Backend setup
+### 🔹 2. Setup the Backend
 
 ```bash
 cd backend
@@ -104,11 +74,9 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Backend will run at 👉 **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+👉 Access API Docs: **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)**
 
-Swagger Docs available at: **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)**
-
-### 🔹 3. Frontend setup
+### 🔹 3. Setup the Frontend
 
 ```bash
 cd frontend
@@ -116,106 +84,126 @@ npm install
 npm start
 ```
 
-Frontend will run at 👉 **[http://localhost:3000](http://localhost:3000)**
+👉 Frontend runs at: **[http://localhost:3000](http://localhost:3000)**
 
 ---
 
 ## 🧩 How It Works
 
-1. **User Uploads** a PDF / Image via the web interface.
-2. **OCR Engine** (Tesseract) extracts readable text.
-3. **Transformer Models** (T5 & Sentence-BERT) process content and generate contextual questions.
-4. **User Answers** questions on the frontend.
-5. **AI Scoring Engine** analyzes accuracy + speed to estimate IQ & memory level.
-6. **Result Dashboard** visualizes the performance and improvement metrics.
+1. 📤 Upload a **PDF/Image**
+2. 🔍 **OCR Engine** extracts text
+3. 🤖 **Transformer model (T5)** generates smart questions
+4. 🧮 User answers → AI predicts IQ & memory score
+5. 📊 Results displayed on dashboard with improvement insights
 
 ---
 
-## 🧮 Project Phases (Development Roadmap)
+## 📊 API Overview
 
-| Phase       | Goal                   | Highlights                             |
-| ----------- | ---------------------- | -------------------------------------- |
-| **Phase 1** | Research & Planning    | OCR + NLP + AI integration strategy    |
-| **Phase 2** | Model Development      | Tesseract OCR, Transformer Training    |
-| **Phase 3** | Prototype Build        | Working UI + backend API               |
-| **Phase 4** | Testing & Optimization | Bug fixing + AI fine-tuning            |
-| **Phase 5** | Deployment             | Cloud hosting + security hardening     |
-| **Phase 6** | Scaling & Upgrades     | Multilingual AI, adaptive learning 2.0 |
+| Method | Endpoint   | Description                                   |
+| ------ | ---------- | --------------------------------------------- |
+| `POST` | `/upload/` | Upload a PDF or image and generate questions. |
+| `GET`  | `/health`  | Check server health status.                   |
+
+📘 **Swagger Docs:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
-## 🧪 API Reference
+## 🗂 Folder Structure
 
-### `POST /upload/`
-
-Handles file upload and generates context-based questions.
-**Request:** `multipart/form-data`
-**Parameter:** `file (binary)` → PDF or image
-**Response:** AI-generated question set + extracted text sample
-
-Example:
-
-```json
-{
-  "text_extracted": "Artificial Intelligence enables machines to think...",
-  "generated_questions": [
-    "What is Artificial Intelligence?",
-    "How does AI simulate human reasoning?"
-  ]
-}
+```
+MindVault Project App/
+│
+├── backend/
+│   ├── main.py
+│   ├── model/
+│   │   ├── config.json
+│   │   ├── tokenizer_config.json
+│   │   ├── model.safetensors
+│   └── ...
+│
+├── frontend/
+│   ├── src/
+│   ├── package.json
+│   └── ...
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
 ---
 
-## 🔐 .gitignore Essentials
-
-To protect sensitive files & avoid heavy data pushes:
+## 🧱 Project Architecture
 
 ```
-venv/
-node_modules/
-config.json
-*.safetensors
-*.pt
-*.pdf
-*.csv
-*.xlsx
-__pycache__/
+[User Uploads File] → [FastAPI Backend]
+        ↓
+   OCR (Tesseract)
+        ↓
+ Transformer Model (T5)
+        ↓
+ Generate Questions + Evaluate Answers
+        ↓
+     Return IQ & Memory Score
+        ↓
+   [React Frontend Dashboard]
 ```
 
 ---
 
-## 🧑‍💻 Team & Credits
+## 🧩 Development Roadmap
 
-* **Project Lead:** Kushagra Chandel
-* **Backend & AI:** FastAPI · PyTorch · Transformers
-* **Frontend:** React · Tailwind · REST Integration
+| Phase   | Goal                   | Status         |
+| ------- | ---------------------- | -------------- |
+| Phase 1 | Research & Planning    | ✅ Completed    |
+| Phase 2 | Model Integration      | ✅ Done         |
+| Phase 3 | Prototype Build        | ✅ Tested       |
+| Phase 4 | Optimization & Testing | ⚙️ In progress |
+| Phase 5 | Deployment             | 🚀 Coming Soon |
+| Phase 6 | Scaling & Gamification | 🔜 Planned     |
+
+---
+
+## 🖼 Screenshots
+
+| FastAPI Docs                           | Upload Interface                       | Dashboard                                 |
+| -------------------------------------- | -------------------------------------- | ----------------------------------------- |
+| ![FastAPI](./screenshots/api_docs.png) | ![Upload](./screenshots/upload_ui.png) | ![Dashboard](./screenshots/dashboard.png) |
 
 ---
 
 ## 🧾 License
 
-This project is licensed under the **MIT License** – feel free to fork, modify, and contribute.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 🏁 Future Enhancements
+## 👨‍💻 Author
 
-* 🎤 Voice-based answering using Speech-to-Text
-* 🌍 Multilingual support (Hindi, Spanish, French etc.)
-* 📊 Gamified dashboards & leaderboards
-* 📱 Mobile app version (React Native / Flutter)
-* 🧠 Neurosymbolic AI integration for deeper reasoning
-
-## 💬 Feedback & Contact
-
-If you find this project interesting or want to collaborate, reach out:
-📧 **[Email](mailto:chandelkushagra@gmail.com)**
-🔗 [GitHub Profile](https://github.com/Kushagra-Chandel)  |  [LinkedIn](https://www.linkedin.com/in/kushagra-singh-chandel/)
+**Rohan**
+💼 AI / Full Stack Developer
+📧 [Email](mailto:rohan.ai.dev@outlook.com)
+🌐 [GitHub](https://github.com/Kushagra-Chandel) | [LinkedIn](https://www.linkedin.com/in/kushagra-singh-chandel/)
 
 ---
 
-> 🧠 *“Read • Think • Answer • Evolve – MindVault helps you unlock the power of your mind.”*
-
+<p align="center">
+  “Read • Think • Answer • Evolve – MindVault helps you unlock the power of your mind.”  
+  <br><br>
+  ⭐ Don’t forget to star the repo if you found it useful!
+</p>
 ```
+
+---
+
+### 🪄 What makes it “interactive” like your reference:
+
+* Center-aligned header & badges
+* Emoji-based sections
+* Markdown tables for clarity
+* Syntax-highlighted commands
+* Screenshot placeholders
+* Collapsible feel with clean visual hierarchy
+* Perfect for GitHub dark mode
 
