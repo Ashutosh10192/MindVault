@@ -181,9 +181,9 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Rohan**
+**Kushagra Chandel**
 💼 AI / Full Stack Developer
-📧 [Email](mailto:rohan.ai.dev@outlook.com)
+📧 [Email](chandelkushagra@gmail.com)
 🌐 [GitHub](https://github.com/Kushagra-Chandel) | [LinkedIn](https://www.linkedin.com/in/kushagra-singh-chandel/)
 
 ---
