@@ -1,0 +1,51 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.pkl
+
+# === Virtual environment ===
+venv/
+.env/
+env/
+*.env
+
+# === Node.js (frontend) ===
+node_modules/
+dist/
+build/
+.cache/
+*.lock
+
+# === IDE / OS Files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === AI Models / Data ===
+*.bin
+*.pt
+*.ckpt
+*.weights
+*.model
+*.h5
+*.csv
+*.json
+*.pdf
+*.xlsx
+
+# === Logs / Temporary ===
+logs/
+uploads/
+__pycache__/
+*.tmp
+*.bak
+
+# === Private configs / paths ===
+config.json
+tokenizer_config.json
+special_tokens_map.json
+model.safetensors
