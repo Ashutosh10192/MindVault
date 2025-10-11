@@ -165,14 +165,6 @@ MindVault Project App/
 
 ---
 
-## 🖼 Screenshots
-
-| FastAPI Docs                           | Upload Interface                       | Dashboard                                 |
-| -------------------------------------- | -------------------------------------- | ----------------------------------------- |
-| ![FastAPI](./screenshots/api_docs.png) | ![Upload](./screenshots/upload_ui.png) | ![Dashboard](./screenshots/dashboard.png) |
-
----
-
 ## 🧾 License
 
 This project is licensed under the [MIT License](LICENSE).
@@ -182,7 +174,7 @@ This project is licensed under the [MIT License](LICENSE).
 ## 👨‍💻 Author
 
 **Kushagra Chandel**
-💼 AI / Full Stack Developer
+💼 AI Engineer
 📧 [Email](chandelkushagra@gmail.com)
 🌐 [GitHub](https://github.com/Kushagra-Chandel) | [LinkedIn](https://www.linkedin.com/in/kushagra-singh-chandel/)
 
